@@ -8,6 +8,9 @@ const userRoutes = require('./src/routes/userRoutes')
 //Criar uma aplicação express
 const app = express();
 
+//Para definir para que o express
+app.use(express.json())
+
 //Definir a porta em que o servidor irá funcionar (escutar)
 const porta = 8000;
 
