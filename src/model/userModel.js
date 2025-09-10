@@ -46,9 +46,23 @@ const deleteUser  = (id) => {
     return null
 }
 
+
+//Função para atualizar dados de um usuario 
+const updateUser = (dataUser) => {
+
+    //Descobritr o idex do elemento para excluir
+    const index = user.findIndex(user => user.id === dataUser.id)
+
+    //Aterando os dados 
+    users[index] = dataUser
+
+    return users[index]
+}
+
 module.exports = {
     findAll,
     findById,
     create,
-    deleteUser
+    deleteUser,
+    updateUser
 }

@@ -19,4 +19,6 @@ router.post('/', userController.createUser)
 //Criando uma rota de deletar o usuario
 router.delete('/:id', userController.deleteUser)
 
+router.put('/', userController.updateUser)
+
 module.exports = router;
